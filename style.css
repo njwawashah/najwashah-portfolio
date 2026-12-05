@@ -190,57 +190,6 @@ body {
     z-index: 2;
 }
 
-
-/* PASTEL FOLDER DECORATIONS */
-.folder {
-    position: absolute;
-    width: 100px;
-    height: 70px;
-    border-radius: 5px;
-    z-index: 3;
-}
-
-.folder::before {
-    content: "";
-    position: absolute;
-    width: 48px;
-    height: 9px;
-    top: -8px;
-    left: 0;
-    border-radius: 5px 5px 0 0;
-}
-
-.folder-pink {
-    background: #F5AFCB;
-    top: 55px;
-    left: -55px;
-}
-
-.folder-pink::before {
-    background: #F5AFCB;
-}
-
-.folder-blue {
-    background: #37B1DE;
-    top: 280px;
-    right: -45px;
-}
-
-.folder-blue::before {
-    background: #37B1DE;
-}
-
-.folder-yellow {
-    background: #F9DA70;
-    bottom: 100px;
-    left: -65px;
-}
-
-.folder-yellow::before {
-    background: #F9DA70;
-}
-
-
 /* FOOTER */
 footer {
     text-align: center;
