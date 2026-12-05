@@ -84,6 +84,11 @@ body {
     text-align: left;
 }
 
+.hero-details {
+    width: 100%;
+    max-width: 720px;
+}
+
 .script-name {
     font-family: 'Avallon Alt', cursive;
     font-size: 65px;
@@ -109,10 +114,9 @@ body {
 .description {
     font-size: 17px;
     line-height: 1.8;
-    width: 100%;
-    max-width: 720px;
     text-align: center;
     margin: 20px 0 35px;
+    width: 100%;
 }
 
 
@@ -137,6 +141,11 @@ body {
 
 
 /* SOCIAL LINKS */
+
+.button-container {
+    text-align: center;
+}
+
 .social-links {
     display: flex;
     justify-content: center;
