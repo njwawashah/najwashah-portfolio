@@ -203,6 +203,11 @@ footer {
 @media (max-width: 900px) {
 
     .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
         flex-direction: column;
     }
 
@@ -241,6 +246,11 @@ footer {
 @media (max-width: 600px) {
 
     .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
         padding: 20px 15px;
     }
 
