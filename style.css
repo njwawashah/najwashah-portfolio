@@ -26,7 +26,7 @@ body {
 /* NAVIGATION BAR */
 .navbar {
     width: 100%;
-    padding: 22px 2.5%;
+    padding: 12px 2.5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -251,7 +251,7 @@ footer {
         left: 0;
         width: 100%;
         z-index: 1000;
-        padding: 20px 15px;
+        padding: 10px 15px;
     }
 
     .nav-links {
