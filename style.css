@@ -179,7 +179,6 @@ body {
 .hero-image {
     flex: 0 0 38%;
     max-width: 480px;
-    height: 650px;
     position: relative;
     margin-right: 10px;
 }
@@ -204,7 +203,7 @@ footer {
 
 
 /* RESPONSIVE DESIGN */
-@media (max-width: 1100px) {
+@media (max-width: 768px) {
 
     .navbar {
         flex-direction: column;
