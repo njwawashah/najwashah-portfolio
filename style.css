@@ -70,7 +70,7 @@ body {
 /* HERO SECTION */
 .hero {
     min-height: 85vh;
-    padding: 30px 6.3% 35px;
+    padding: 65px 6.3% 35px;
     display: flex;
     align-items: center;
     justify-content: space-between;
