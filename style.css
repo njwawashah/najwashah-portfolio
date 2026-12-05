@@ -7,7 +7,6 @@
     font-style: normal;
 }
 
-
 /* GENERAL SETTINGS */
 * {
     margin: 0;
@@ -24,7 +23,6 @@ body {
     font-family: 'Poppins', sans-serif;
     color: #171217;
 }
-
 
 /* NAVIGATION BAR */
 .navbar {
@@ -63,7 +61,6 @@ body {
     color: #64112F;
 }
 
-
 /* HERO SECTION */
 .hero {
     min-height: 85vh;
@@ -75,18 +72,13 @@ body {
     overflow: hidden;
 }
 
-
 /* LEFT CONTENT */
 .hero-content {
     flex: 1;
+    min-width: 0;
     max-width: 850px;
     z-index: 2;
     text-align: left;
-}
-
-.hero-details {
-    width: 100%;
-    max-width: 720px;
 }
 
 .script-name {
@@ -95,32 +87,39 @@ body {
     color: #000000;
     line-height: 1;
     text-align: left;
-    margin: 0;
-    padding: 0;
 }
 
 .main-title {
     font-family: 'League Gothic', sans-serif;
-    font-size: clamp(150px, 16vw, 240px);
+    font-size: clamp(145px, 16vw, 230px);
     color: #64112F;
     font-weight: 400;
     line-height: 0.85;
     text-align: left;
-    margin: 0;
-    padding: 0;
     white-space: nowrap;
+}
+
+.hero-details {
+    width: 100%;
+    max-width: 720px;
 }
 
 .description {
     font-size: 17px;
     line-height: 1.8;
     text-align: center;
-    margin: 20px 0 35px;
+    margin: 20px 0 25px;
     width: 100%;
 }
 
+/* LET'S CONNECT */
+.button-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 15px;
+}
 
-/* CONNECT BUTTON */
 .connect-button {
     display: inline-block;
     background: transparent;
@@ -137,16 +136,10 @@ body {
 
 .connect-button:hover {
     background: #64112F;
-    color: #fff;
+    color: #FFFFFF;
 }
-
 
 /* SOCIAL LINKS */
-
-.button-container {
-    text-align: center;
-}
-
 .social-links {
     display: flex;
     justify-content: center;
@@ -171,25 +164,25 @@ body {
 
 .social-links a:hover {
     background-color: #64112F;
-    color: white;
+    color: #FFFFFF;
     border-color: #64112F;
 }
 
-
 /* RIGHT IMAGE */
-
 .hero-image {
     flex: 0 0 38%;
     max-width: 480px;
     height: 550px;
     position: relative;
     margin-right: 10px;
+    transform: translateY(-35px);
 }
 
 .profile-image {
+    display: block;
     position: absolute;
     width: 100%;
-    height: 110%;
+    height: 100%;
     object-fit: contain;
     object-position: center bottom;
     bottom: 0;
@@ -204,9 +197,8 @@ footer {
     font-size: 12px;
 }
 
-
-/* RESPONSIVE DESIGN */
-@media (max-width: 768px) {
+/* TABLET RESPONSIVE */
+@media (max-width: 900px) {
 
     .navbar {
         flex-direction: column;
@@ -221,24 +213,29 @@ footer {
     .hero {
         flex-direction: column;
         padding-top: 50px;
+        gap: 20px;
     }
 
     .hero-content {
         width: 100%;
+        max-width: 850px;
     }
 
     .hero-image {
         width: 75%;
-        flex-basis: auto;
-        margin: 30px auto;
+        max-width: 480px;
+        height: 450px;
+        flex: none;
+        margin: 20px auto 0;
+        transform: none;
     }
 
     .main-title {
         font-size: clamp(100px, 17vw, 180px);
     }
-
 }
 
+/* MOBILE RESPONSIVE */
 @media (max-width: 600px) {
 
     .navbar {
@@ -266,7 +263,7 @@ footer {
     }
 
     .connect-button {
-        padding: 13px 35px;
+        padding: 13px 30px;
         font-size: 14px;
     }
 
@@ -284,10 +281,4 @@ footer {
         width: 85%;
         height: 450px;
     }
-
-    .folder {
-        width: 65px;
-        height: 48px;
-    }
-
 }
