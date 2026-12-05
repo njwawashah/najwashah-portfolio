@@ -1,7 +1,8 @@
 
 /* CUSTOM FONT */
 @font-face {
-    font-family: 'Caveat', cursive;
+    font-family: 'Adelia';
+    src: url('fonts/adelia alternate.otf') format('opentype');
     font-weight: normal;
     font-style: normal;
 }
@@ -87,7 +88,7 @@ body {
 }
 
 .script-name {
-    font-family: 'Avallon Alt', cursive;
+    font-family: 'Adelia', cursive;
     font-size: 65px;
     color: #000000;
     line-height: 1;
