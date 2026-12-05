@@ -179,7 +179,7 @@ body {
 
 .profile-image {
     display: block;
-    width: 100%;
+    width: 115%;
     height: auto;
     object-fit: contain;
 }
