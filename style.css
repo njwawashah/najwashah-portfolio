@@ -186,12 +186,15 @@ body {
 }
 
 .profile-image {
-    display: block;
+    position: absolute;
     width: 100%;
-    height: auto;
+    height: 110%;
     object-fit: contain;
+    object-position: center bottom;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
 }
-
 /* FOOTER */
 footer {
     text-align: center;
