@@ -69,7 +69,7 @@ body {
     min-height: 85vh;
     padding: 35px 6.3%;
     display: flex;
-    align-items: center;
+    align-items: left;
     justify-content: space-between;
     gap: 45px;
     overflow: hidden;
