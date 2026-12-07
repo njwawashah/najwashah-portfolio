@@ -227,13 +227,13 @@ body {
    ABOUT ME SECTION
 ========================================= */
 .about-section {
-    min-height: 100vh;
-    padding: 110px 7.5% 60px;
+    min-height: 90vh;
+    padding: 90px 7.5% 40px;
     display: grid;
     grid-template-columns: 32% 1fr;
     align-items: center;
     gap: 4%;
-    
+
     scroll-margin-top: 60px;
 }
 
@@ -481,8 +481,8 @@ footer {
 ========================================= */
 
 .education-section {
-    min-height: 100vh;
-    padding: 110px 9% 100px;
+    min-height: auto;
+    padding: 90px 9% 60px;
     scroll-margin-top: 60px;
 }
 
@@ -594,10 +594,9 @@ footer {
 /* =========================================
    CERTIFICATES SECTION
 ========================================= */
-
 .certificates-section {
-    min-height: 100vh;
-    padding: 110px 5% 100px;
+    min-height: auto;
+    padding: 90px 5% 60px;
     scroll-margin-top: 60px;
 }
 
