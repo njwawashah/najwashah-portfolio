@@ -228,13 +228,11 @@ body {
 ========================================= */
 
 .about-section {
-    min-height: 100vh;
-    min-height: 100svh;
-    padding: 60px 7.5% 220px;
+    min-height: auto;
+    padding: 80px 7.5% 50px;
     display: grid;
     grid-template-columns: 32% 1fr;
     align-items: center;
-    align-content: center;
     gap: 4%;
     scroll-margin-top: 0;
 }
@@ -474,7 +472,7 @@ footer {
 ========================================= */
 .education-section {
     min-height: 100vh;
-    padding: 80px 9% 50px;
+    padding: 60px 9% 70px;
     scroll-margin-top: 0;
 }
 
