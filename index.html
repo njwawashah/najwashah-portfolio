@@ -6,14 +6,14 @@
   <title>Najwa's Portfolio | njwa</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <!-- Header Navigation -->
   <header>
-    <a href="#home" class="logo">njwa</a>
+    <a href="#home" class="logo script-font">njwa</a>
     <nav>
       <a href="#about">About Me</a>
       <a href="#education">Education</a>
@@ -25,12 +25,12 @@
   <!-- Hero Section -->
   <section id="home" class="hero">
     <div class="hero-left">
-      <div class="script-intro">najwa's</div>
+      <div class="script-intro script-font">najwa's</div>
       <h1>PORTFOLIO</h1>
       <p>
         A glimpse into my journey, creative work, and the software engineering experiences that continue to shape me.
       </p>
-      <a href="#projects" class="btn-primary">Explore My Projects</a>
+      <a href="#about" class="btn-primary">LET'S CONNECT</a>
 
       <div class="socials">
         <a href="https://github.com/" target="_blank" title="GitHub">GH</a>
@@ -42,10 +42,10 @@
 
     <div class="hero-right">
       <div class="hero-image-wrap">
-        <img src="images/najwaHome.jpg" alt="Najwa Maisarah" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <img src="images/najwaHome.png" alt="Najwa Maisarah" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
         <div class="image-fallback" style="display:none;">
           <strong>Gambar Tidak Dijumpai</strong><br>
-          <small>Pastikan fail gambar berada di <code>images/najwaHome.jpg</code> dalam repository GitHub anda.</small>
+          <small>Pastikan fail gambar berada di <code>images/najwaHome.png</code>.</small>
         </div>
       </div>
     </div>
@@ -53,35 +53,36 @@
 
   <!-- About Me Section -->
   <section id="about" class="about-section">
-    <span class="section-tag">Get To Know Me</span>
-    <h2 class="section-title">ABOUT ME</h2>
-    <div class="about-grid">
-      <div class="about-text">
-        <p>
-          Hi! I'm <strong>Najwa Maisarah</strong>, a final-year Computer Science & Software Engineering student passionate about building practical, user-friendly web and mobile applications.
-        </p>
-        <p>
-          I enjoy turning real-world problems—from student academic planning to tuition and booking management—into clean, responsive digital solutions. Beyond coding, I love UI/UX aesthetics, creative storytelling, and continuous learning.
-        </p>
-
-        <div class="skills-wrap">
-          <span class="skill-pill">Flutter & Dart</span>
-          <span class="skill-pill">PHP & CodeIgniter 4</span>
-          <span class="skill-pill">HTML / CSS / JavaScript</span>
-          <span class="skill-pill">MySQL Database</span>
-          <span class="skill-pill">UI/UX Design</span>
-          <span class="skill-pill">Git & GitHub</span>
+    <div class="about-layout">
+      <div class="about-window">
+        <div class="window-bar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="window-body">
+          <!-- Tukar nama fail gambar di bawah mengikut fail gambar About Me dalam folder images/ -->
+          <img src="images/najwaAbout.jpg" alt="Najwa Maisarah" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="about-img-fallback" style="display:none;">
+            Letak gambar di <code>images/najwaAbout.jpg</code>
+          </div>
         </div>
       </div>
 
-      <div class="about-highlights">
-        <h3>Quick Snapshot</h3>
-        <ul>
-          <li><strong>Focus:</strong> Web & Mobile App Development</li>
-          <li><strong>Current Project:</strong> AI-Powered Academic Planning System (FYP)</li>
-          <li><strong>Location:</strong> Terengganu, Malaysia</li>
-          <li><strong>Interests:</strong> Software Architecture, UI Aesthetics, Creative Writing</li>
-        </ul>
+      <div class="about-content">
+        <div class="about-greeting script-font">hi, i'm</div>
+        <h2 class="about-name">NAJWA MAISARAH!</h2>
+        <p>
+          I am a final-year Computer Science student at Universiti Sultan Zainal Abidin (UniSZA), majoring in Software Development with an interest in software systems, UI/UX design, and practical problem-solving. Throughout my academic journey, I have built web and mobile applications—such as SmartTutorHub, Smart Student Planner, and booking management apps—while strengthening skills in programming, teamwork, and visual presentation.
+        </p>
+
+        <div class="skills-wrap">
+          <span class="skill-pill">Flutter &amp; Dart</span>
+          <span class="skill-pill">PHP &amp; CodeIgniter 4</span>
+          <span class="skill-pill">HTML / CSS / JS</span>
+          <span class="skill-pill">MySQL</span>
+          <span class="skill-pill">UI/UX Design</span>
+        </div>
       </div>
     </div>
   </section>
@@ -167,7 +168,7 @@
       <div class="project-card" data-category="mobile">
         <div>
           <span class="project-type">Mobile App</span>
-          <h3>Tuition & Online Booking App</h3>
+          <h3>Tuition &amp; Online Booking App</h3>
           <p>
             A comprehensive mobile booking management system with Student, Tutor, and Admin roles for browsing Form 1–SPM subjects, booking classes, and tracking payments.
           </p>
