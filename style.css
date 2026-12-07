@@ -23,7 +23,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 60px;
+    scroll-padding-top: 70px;
 }
 
 body {
@@ -227,14 +227,13 @@ body {
    ABOUT ME SECTION
 ========================================= */
 .about-section {
-    min-height: 90vh;
-    padding: 90px 7.5% 40px;
+    min-height: 100vh;
+    padding: 80px 7.5% 40px;
     display: grid;
     grid-template-columns: 32% 1fr;
     align-items: center;
     gap: 4%;
-
-    scroll-margin-top: 60px;
+    scroll-margin-top: 0;
 }
 
 /* BROWSER FRAME */
@@ -481,9 +480,9 @@ footer {
 ========================================= */
 
 .education-section {
-    min-height: auto;
-    padding: 90px 9% 60px;
-    scroll-margin-top: 60px;
+    min-height: 100vh;
+    padding: 100px 9% 70px;
+    scroll-margin-top: 0;
 }
 
 .section-heading {
@@ -595,9 +594,9 @@ footer {
    CERTIFICATES SECTION
 ========================================= */
 .certificates-section {
-    min-height: auto;
-    padding: 90px 5% 60px;
-    scroll-margin-top: 60px;
+    min-height: 100vh;
+    padding: 100px 5% 70px;
+    scroll-margin-top: 0;
 }
 
 
