@@ -1,352 +1,233 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Najwa's Portfolio</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=League+Gothic&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Najwa's Portfolio | njwa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-    <!-- NAVIGATION BAR -->
-    <header>
-        <nav class="navbar">
+  <!-- Header Navigation -->
+  <header>
+    <a href="#home" class="logo">njwa</a>
+    <nav>
+      <a href="#about">About Me</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-            <a href="#" class="logo">njwa</a>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-left">
+      <div class="script-intro">najwa's</div>
+      <h1>PORTFOLIO</h1>
+      <p>
+        A glimpse into my journey, creative work, and the software engineering experiences that continue to shape me.
+      </p>
+      <a href="#projects" class="btn-primary">Explore My Projects</a>
 
-            <ul class="nav-links">
-            <li><a href="#about">ABOUT ME</a></li>
-            <li><a href="#education">EDUCATION</a></li>
-            <li><a href="#careers">CAREERS</a></li>
-            <li><a href="#trends">TRENDS</a></li>
-            <li><a href="#planning">PLANNING</a></li>
-            <li><a href="#project">PROJECT</a></li>
-            <li><a href="#certificates">CERTIFICATES</a></li>
-            <li><a href="#reflection">REFLECTION</a></li>
+      <div class="socials">
+        <a href="https://github.com/" target="_blank" title="GitHub">GH</a>
+        <a href="https://linkedin.com/" target="_blank" title="LinkedIn">in</a>
+        <a href="https://instagram.com/" target="_blank" title="Instagram">ig</a>
+        <a href="mailto:najwa@example.com" title="Email">✉</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-image-wrap">
+        <img src="najwaHome.jpg" alt="Najwa Maisarah" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="image-fallback" style="display:none;">
+          <strong>Letak Gambar Anda Di Sini</strong><br>
+          <small>Simpan gambar yang sudah diedit sebagai <code>najwa.png</code> (atau tukar <code>src</code> ke <code>najwa.jpg</code>) dalam folder GitHub yang sama.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="about-section">
+    <span class="section-tag">Get To Know Me</span>
+    <h2 class="section-title">ABOUT ME</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          Hi! I'm <strong>Najwa Maisarah</strong>, a final-year Computer Science & Software Engineering student passionate about building practical, user-friendly web and mobile applications.
+        </p>
+        <p>
+          I enjoy turning real-world problems—from student academic planning to tuition and booking management—into clean, responsive digital solutions. Beyond coding, I love UI/UX aesthetics, creative storytelling, and continuous learning.
+        </p>
+
+        <div class="skills-wrap">
+          <span class="skill-pill">Flutter & Dart</span>
+          <span class="skill-pill">PHP & CodeIgniter 4</span>
+          <span class="skill-pill">HTML / CSS / JavaScript</span>
+          <span class="skill-pill">MySQL Database</span>
+          <span class="skill-pill">UI/UX Design</span>
+          <span class="skill-pill">Git & GitHub</span>
+        </div>
+      </div>
+
+      <div class="about-highlights">
+        <h3>Quick Snapshot</h3>
+        <ul>
+          <li><strong>Focus:</strong> Web & Mobile App Development</li>
+          <li><strong>Current Project:</strong> AI-Powered Academic Planning System (FYP)</li>
+          <li><strong>Location:</strong> Terengganu, Malaysia</li>
+          <li><strong>Interests:</strong> Software Architecture, UI Aesthetics, Creative Writing</li>
         </ul>
-
-        </nav>
-    </header>
-
-
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
-
-        <!-- LEFT CONTENT -->
-        <div class="hero-content">
-
-            <h2 class="script-name">najwa's</h2>
-
-            <h1 class="main-title">PORTFOLIO</h1>
-
-            <div class="hero-details">
-
-    <p class="description">
-        A glimpse into my journey, creative work, and the
-        experiences that continue to shape me.
-    </p>
-
-    <div class="button-container">
-        <a href="#connect" class="connect-button">
-            LET'S CONNECT
-        </a>
+      </div>
     </div>
+  </section>
 
-    <div class="social-links">
-    <a href="https://www.linkedin.com/in/najwa-shah"
-       target="_blank" aria-label="LinkedIn">
-        <i class="fa-brands fa-linkedin-in"></i>
-    </a>
-
-    <a href="https://www.instagram.com/njwa._m"
-       target="_blank" aria-label="Instagram">
-        <i class="fa-brands fa-instagram"></i>
-    </a>
-
-    <a href="mailto:njwawashah@gmail.com"
-       aria-label="Email">
-        <i class="fa-solid fa-envelope"></i>
-    </a>
-
-    <a href="https://www.facebook.com/najwa.maisarah"
-       target="_blank" aria-label="Facebook">
-        <i class="fa-brands fa-facebook-f"></i>
-    </a>
-    </div>
-
-</div>
-
-</div>
-        
-        <!-- RIGHT IMAGE -->
-        <div class="hero-image">
-            <img src="images/najwaHome.jpg"
-                alt="Portrait of Najwa"
-                class="profile-image">
-        </div>
-
-    </section>
-
-    
-<!-- ABOUT ME SECTION -->
-<section class="about-section" id="about">
-
-    <!-- PROFILE IMAGE -->
-    <div class="about-image">
-        <img src="images/aboutme.jpg"
-             alt="Najwa Maisarah">
-    </div>
-
-    <!-- ABOUT CONTENT -->
-    <div class="about-content">
-
-        <h2 class="about-greeting">hi, i'm</h2>
-
-        <h1 class="about-name">NAJWA MAISARAH!</h1>
-
-        <p class="about-description">
-            I am a final-year Computer Science student at
-            Universiti Sultan Zainal Abidin (UniSZA), majoring
-            in Software Development and a JPA scholar with an
-            interest in software development, visual design
-            and creative communication. Throughout my academic
-            journey, I have developed skills in programming,
-            problem-solving, teamwork and project development.
-            I also have experience in video editing, poster
-            design and creating visual content through my
-            involvement in student organisations and university
-            programmes.
+  <!-- Education Section -->
+  <section id="education">
+    <span class="section-tag">Academic Background</span>
+    <h2 class="section-title">EDUCATION</h2>
+    <div class="edu-timeline">
+      <div class="edu-card">
+        <span class="edu-year">2023 – Present (Final Year)</span>
+        <h3>Bachelor of Computer Science (Software Development)</h3>
+        <div class="edu-inst">Universiti Sultan Zainal Abidin (UniSZA)</div>
+        <p>
+          Relevant Coursework: Internet Computing, Mobile Application Framework, Database Design, Algorithm Analysis, Software Project Management, and Information Security Auditing.
         </p>
+      </div>
 
-    </div>
-
-</section>
-
-
-<!-- EDUCATION SECTION -->
-<section class="education-section" id="education">
-    <div class="section-heading reveal">
-        <div class="heading-icon">
-            <i class="fa-solid fa-graduation-cap"></i>
-        </div>
-        <h1>EDUCATION</h1>
-    </div>
-    <div class="education-timeline">
-
-        <!-- UNIVERSITY -->
-        <div class="education-item reveal">
-            <div class="timeline-dot"></div>
-            <div class="education-details">
-                <div class="education-title">
-                    <h2>
-                        Bachelor of Computer Science
-                        (Software Development) with Honours
-                    </h2>
-                    <span>2024 - 2028</span>
-                </div>
-                <p class="institution">
-                    Universiti Sultan Zainal Abidin (UniSZA)
-                </p>
-                <ul>
-                    <li>3.85 CGPA</li>
-                    <li>JPA Scholar</li>
-                    <li>
-                        Faculty of Informatics and Computing
-                        Students Association (PMFIK)
-                    </li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- MATRICULATION -->
-        <div class="education-item reveal">
-            <div class="timeline-dot"></div>
-            <div class="education-details">
-                <div class="education-title">
-                    <h2>Physical Science</h2>
-                    <span>2023 - 2024</span>
-                </div>
-                <p class="institution">
-                    Kolej Matrikulasi Kelantan (KMKt)
-                </p>
-                <ul>
-                    <li>CGPA: [Insert CGPA]</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- SPM -->
-        <div class="education-item reveal">
-            <div class="timeline-dot"></div>
-            <div class="education-details">
-                <div class="education-title">
-                    <h2>Sijil Pelajaran Malaysia (SPM)</h2>
-                    <span>2018 - 2023</span>
-                </div>
-                <p class="institution">
-                    Sekolah Menengah Kebangsaan Salor
-                </p>
-                <ul>
-                    <li>[Insert SPM Results]</li>
-                </ul>
-            </div>
-        </div>
-        
-    </div>
-</section>
-
-    
-<!-- CERTIFICATES SECTION -->
-<section class="certificates-section" id="certificates">
-
-    <!-- SECTION TITLE -->
-    <div class="certificate-heading reveal">
-
-        <p class="verified-text">Verified</p>
-
-        <h1>CERTIFICATES</h1>
-
-        <p class="certificate-subtitle">
-            A collection of my academic achievements,
-            recognitions and experiences.
+      <div class="edu-card">
+        <span class="edu-year">Pre-University / Foundation</span>
+        <h3>Matriculation / Foundation Studies</h3>
+        <div class="edu-inst">Ministry of Education Malaysia</div>
+        <p>
+          Built a strong analytical foundation in Mathematics, Computer Science fundamentals, and collaborative problem-solving.
         </p>
+      </div>
+    </div>
+  </section>
 
+  <!-- Projects Section -->
+  <section id="projects">
+    <span class="section-tag">Featured Work</span>
+    <h2 class="section-title">MY PROJECTS</h2>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterProjects('all', this)">All Projects</button>
+      <button class="filter-btn" onclick="filterProjects('web', this)">Web Apps</button>
+      <button class="filter-btn" onclick="filterProjects('mobile', this)">Mobile Apps</button>
     </div>
 
-
-    <!-- ACADEMIC CERTIFICATES -->
-    <div class="certificate-category reveal">
-
-        <div class="category-heading">
-            <h2>Academic</h2>
-            <span></span>
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <div class="project-card" data-category="web">
+        <div>
+          <span class="project-type">Web Application</span>
+          <h3>SmartTutorHub</h3>
+          <p>
+            A web-based tutor matching and academic management platform connecting students with qualified tutors, featuring session scheduling and profile management.
+          </p>
+          <div class="tech-tags">
+            <span>CodeIgniter 4</span>
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>Bootstrap</span>
+          </div>
         </div>
-
-        <div class="certificate-grid">
-
-            <div class="certificate-card">
-                <a href="images/certificates/academics/sem1.jpg"
-                   target="_blank">
-                    <img src="images/certificates/academics/sem1.jpg"
-                         alt="Academic Certificate 1">
-                </a>
-                <p>Anugerah Dekan Semester 1</p>
-            </div>
-
-            <div class="certificate-card">
-                <a href="images/certificates/academics/sem2.jpg"
-                   target="_blank">
-                    <img src="images/certificates/academics/sem2.jpg"
-                         alt="Academic Certificate 2">
-                </a>
-                <p>Anugerah Dekan Semester 2</p>
-            </div>
-
-            <div class="certificate-card">
-                <a href="images/certificates/academics/sem3.jpg"
-                   target="_blank">
-                    <img src="images/certificates/academics/sem3.jpg"
-                         alt="Academic Certificate 3">
-                </a>
-                <p>Anugerah Dekan Semester 3</p>
-            </div>
-
-            <div class="certificate-card">
-                <a href="images/certificates/academics/sem4.jpg"
-                   target="_blank">
-                    <img src="images/certificates/academics/sem4.jpg"
-                         alt="Anugerah Dekan Semester 4">
-                </a>
-                <p>Academic Certificate 4</p>
-            </div>
-
+        <div class="project-links">
+          <a href="https://github.com/" target="_blank">GitHub Repo →</a>
         </div>
+      </div>
 
+      <!-- Project 2 -->
+      <div class="project-card" data-category="mobile">
+        <div>
+          <span class="project-type">Mobile App (FYP)</span>
+          <h3>Smart Student Planner</h3>
+          <p>
+            An intelligent academic planning system with AI-powered study plan generation and adaptive scheduling tailored to student deadlines and workload.
+          </p>
+          <div class="tech-tags">
+            <span>Flutter</span>
+            <span>Dart</span>
+            <span>AI Scheduling</span>
+            <span>Firebase / SQL</span>
+          </div>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/" target="_blank">GitHub Repo →</a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card" data-category="mobile">
+        <div>
+          <span class="project-type">Mobile App</span>
+          <h3>Tuition & Online Booking App</h3>
+          <p>
+            A comprehensive mobile booking management system with Student, Tutor, and Admin roles for browsing Form 1–SPM subjects, booking classes, and tracking payments.
+          </p>
+          <div class="tech-tags">
+            <span>Flutter</span>
+            <span>Dart</span>
+            <span>Multi-Role UI</span>
+          </div>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/" target="_blank">GitHub Repo →</a>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card" data-category="mobile">
+        <div>
+          <span class="project-type">Mobile App</span>
+          <h3>Melati Travel Agency App</h3>
+          <p>
+            A travel package discovery and booking mobile application designed with intuitive navigation, itinerary previews, and seamless user experience.
+          </p>
+          <div class="tech-tags">
+            <span>Flutter</span>
+            <span>Dart</span>
+            <span>UI/UX</span>
+          </div>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/" target="_blank">GitHub Repo →</a>
+        </div>
+      </div>
     </div>
+  </section>
 
-
-    <!-- ORGANIZATION CERTIFICATES -->
-    <div class="certificate-category reveal">
-
-        <div class="category-heading">
-            <h2>Organizations</h2>
-            <span></span>
-        </div>
-
-        <div class="certificate-grid">
-
-            <div class="certificate-card">
-                <a href="images/certificates/organizations/certificate1.jpg"
-                   target="_blank">
-                    <img src="images/certificates/organizations/certificate1.jpg"
-                         alt="Organization Certificate 1">
-                </a>
-                <p>Organization Certificate 1</p>
-            </div>
-
-            <div class="certificate-card">
-                <a href="images/certificates/organizations/certificate2.jpg"
-                   target="_blank">
-                    <img src="images/certificates/organizations/certificate2.jpg"
-                         alt="Organization Certificate 2">
-                </a>
-                <p>Organization Certificate 2</p>
-            </div>
-        </div>
+  <!-- Footer -->
+  <footer id="contact">
+    <h2>LET'S CONNECT</h2>
+    <p>Open for internship opportunities, collaborations, and software development projects.</p>
+    <div class="footer-links">
+      <a href="https://github.com/" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+      <a href="mailto:najwa@example.com">Email Me</a>
     </div>
+    <div class="copyright">© 2026 Najwa Maisarah (njwa). Built with ♥ for GitHub Pages.</div>
+  </footer>
 
-</section>
+  <script>
+    function filterProjects(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
 
-
-    <!-- OTHER SECTIONS - TO BE DEVELOPED -->
-    <section id="careers"></section>
-    <section id="trends"></section>
-    <section id="planning"></section>
-    <section id="project"></section>
-    <section id="reflection"></section>
-
-    <footer id="connect">
-        <p>Designed & created by Najwa Shah © 2026</p>
-    </footer>
-
-    
-<script>
-    const revealElements = document.querySelectorAll('.reveal');
-
-    const observer = new IntersectionObserver((entries) => {
-
-        entries.forEach((entry) => {
-
-            if (entry.isIntersecting) {
-
-                entry.target.classList.add('active');
-
-                observer.unobserve(entry.target);
-
-            }
-
-        });
-
-    }, {
-        threshold: 0.15
-    });
-
-    revealElements.forEach((element) => {
-        observer.observe(element);
-    });
-
-</script>
-
-    
+      document.querySelectorAll('.project-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
 </body>
 </html>
