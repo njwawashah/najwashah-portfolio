@@ -1,91 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Najwa's Portfolio | njwa</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Najwa's Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=League+Gothic&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
 
-  <!-- Header Navigation -->
-  <header>
-    <a href="#home" class="logo script-font">njwa</a>
-    <nav>
-      <a href="#about">About Me</a>
-      <a href="#education">Education</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
 
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="hero-left">
-      <div class="script-intro script-font">najwa's</div>
-      <h1>PORTFOLIO</h1>
-      <p>
-        A glimpse into my journey, creative work, and the software engineering experiences that continue to shape me.
-      </p>
-      <a href="#about" class="btn-primary">LET'S CONNECT</a>
+            <a href="#" class="logo">njwa</a>
 
-      <div class="socials">
-        <a href="https://github.com/" target="_blank" title="GitHub">GH</a>
-        <a href="https://linkedin.com/" target="_blank" title="LinkedIn">in</a>
-        <a href="https://instagram.com/" target="_blank" title="Instagram">ig</a>
-        <a href="mailto:najwa@example.com" title="Email">✉</a>
-      </div>
+            <ul class="nav-links">
+            <li><a href="#about">ABOUT ME</a></li>
+            <li><a href="#education">EDUCATION</a></li>
+            <li><a href="#careers">CAREERS</a></li>
+            <li><a href="#trends">TRENDS</a></li>
+            <li><a href="#planning">PLANNING</a></li>
+            <li><a href="#project">PROJECT</a></li>
+            <li><a href="#certificates">CERTIFICATES</a></li>
+            <li><a href="#reflection">REFLECTION</a></li>
+        </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <!-- LEFT CONTENT -->
+        <div class="hero-content">
+
+            <h2 class="script-name">najwa's</h2>
+
+            <h1 class="main-title">PORTFOLIO</h1>
+
+            <div class="hero-details">
+
+    <p class="description">
+        A glimpse into my journey, creative work, and the
+        experiences that continue to shape me.
+    </p>
+
+    <div class="button-container">
+        <a href="#connect" class="connect-button">
+            LET'S CONNECT
+        </a>
     </div>
 
-    <div class="hero-right">
-      <div class="hero-image-wrap">
-        <img src="images/najwaHome.png" alt="Najwa Maisarah" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-        <div class="image-fallback" style="display:none;">
-          <strong>Gambar Tidak Dijumpai</strong><br>
-          <small>Pastikan fail gambar berada di <code>images/najwaHome.png</code>.</small>
-        </div>
-      </div>
+    <div class="social-links">
+    <a href="https://www.linkedin.com/in/najwa-shah"
+       target="_blank" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://www.instagram.com/njwa._m"
+       target="_blank" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="mailto:njwawashah@gmail.com"
+       aria-label="Email">
+        <i class="fa-solid fa-envelope"></i>
+    </a>
+
+    <a href="https://www.facebook.com/najwa.maisarah"
+       target="_blank" aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
     </div>
-  </section>
 
-  <!-- About Me Section -->
-  <section id="about" class="about-section">
-    <div class="about-layout">
-      <div class="about-window">
-        <div class="window-bar">
-          <span class="dot red"></span>
-          <span class="dot yellow"></span>
-          <span class="dot green"></span>
-        </div>
-        <div class="window-body">
-          <!-- Tukar nama fail gambar di bawah mengikut fail gambar About Me dalam folder images/ -->
-          <img src="images/najwaAbout.jpg" alt="Najwa Maisarah" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-          <div class="about-img-fallback" style="display:none;">
-            Letak gambar di <code>images/najwaAbout.jpg</code>
-          </div>
-        </div>
-      </div>
+</div>
 
-      <div class="about-content">
-        <div class="about-greeting script-font">hi, i'm</div>
-        <h2 class="about-name">NAJWA MAISARAH!</h2>
-        <p>
-          I am a final-year Computer Science student at Universiti Sultan Zainal Abidin (UniSZA), majoring in Software Development with an interest in software systems, UI/UX design, and practical problem-solving. Throughout my academic journey, I have built web and mobile applications—such as SmartTutorHub, Smart Student Planner, and booking management apps—while strengthening skills in programming, teamwork, and visual presentation.
+</div>
+        
+        <!-- RIGHT IMAGE -->
+        <div class="hero-image">
+            <img src="images/najwaHome.jpg"
+                alt="Portrait of Najwa"
+                class="profile-image">
+        </div>
+
+    </section>
+
+    
+<!-- ABOUT ME SECTION -->
+<section class="about-section" id="about">
+
+    <!-- PROFILE IMAGE -->
+    <div class="about-image">
+        <img src="images/aboutme.jpg"
+             alt="Najwa Maisarah">
+    </div>
+
+    <!-- ABOUT CONTENT -->
+    <div class="about-content">
+
+        <h2 class="about-greeting">hi, i'm</h2>
+
+        <h1 class="about-name">NAJWA MAISARAH!</h1>
+
+        <p class="about-description">
+            I am a final-year Computer Science student at
+            Universiti Sultan Zainal Abidin (UniSZA), majoring
+            in Software Development and a JPA scholar with an
+            interest in software development, visual design
+            and creative communication. Throughout my academic
+            journey, I have developed skills in programming,
+            problem-solving, teamwork and project development.
+            I also have experience in video editing, poster
+            design and creating visual content through my
+            involvement in student organisations and university
+            programmes.
         </p>
 
-        <div class="skills-wrap">
-          <span class="skill-pill">Flutter &amp; Dart</span>
-          <span class="skill-pill">PHP &amp; CodeIgniter 4</span>
-          <span class="skill-pill">HTML / CSS / JS</span>
-          <span class="skill-pill">MySQL</span>
-          <span class="skill-pill">UI/UX Design</span>
-        </div>
-      </div>
     </div>
-  </section>
+
+</section>
+
 
   <!-- Education Section -->
   <section id="education">
