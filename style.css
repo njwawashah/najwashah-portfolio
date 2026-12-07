@@ -228,20 +228,19 @@ body {
 ========================================= */
 .about-section {
     min-height: 100vh;
-    padding: 80px 7.5% 40px;
+    min-height: 100svh;
+    padding: 60px 7.5% 30px;
     display: grid;
     grid-template-columns: 32% 1fr;
     align-items: center;
+    align-content: center;
     gap: 4%;
     scroll-margin-top: 0;
 }
-
-/* BROWSER FRAME */
 .about-image {
     width: 100%;
     max-width: 430px;
 }
-
 .about-image img {
     display: block;
     width: 100%;
@@ -249,14 +248,9 @@ body {
     object-fit: contain;
     object-position: center;
 }
-
-
-/* ABOUT CONTENT */
-
 .about-content {
     width: 100%;
 }
-
 .about-greeting {
     font-family: 'Adelia', cursive;
     font-size: 75px;
@@ -265,7 +259,6 @@ body {
     margin-bottom: 0;
     line-height: 0.8;
 }
-
 .about-name {
     font-family: 'League Gothic', sans-serif;
     font-size: clamp(65px, 8vw, 125px);
@@ -274,7 +267,6 @@ body {
     margin-top: 5px;
     margin-bottom: 25px;
 }
-
 .about-description {
     font-family: 'Poppins', sans-serif;
     font-size: 17px;
@@ -282,7 +274,6 @@ body {
     text-align: justify;
     color: #171217;
 }
-
 
 /* =========================================
    FOOTER
