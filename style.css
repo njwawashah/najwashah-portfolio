@@ -847,12 +847,3 @@ footer {
     }
 
 }
-
-/* TEMPORARY DEBUG */
-
-.about-section,
-.education-section,
-.certificates-section {
-    outline: 2px solid red;
-    background-color: rgba(255, 0, 0, 0.05);
-}
