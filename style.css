@@ -455,7 +455,11 @@ footer {
     }
 
     .about-greeting {
-        font-size: 50px;
+        font-family: 'Adelia', cursive !important;
+         font-size: 60px;
+         font-weight: normal;
+         color: #000000;
+         margin-bottom: 5px;
     }
 
     .about-name {
@@ -463,8 +467,12 @@ footer {
     }
 
     .about-description {
-        font-size: 13px;
-        line-height: 1.8;
+      font-family: 'League Gothic', sans-serif !important;
+    font-size: clamp(65px, 8vw, 100px);
+    font-weight: 400;
+    line-height: 1;
+    color: #64112F;
+    margin-bottom: 15px;
     }
 
 }
