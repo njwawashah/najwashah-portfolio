@@ -98,62 +98,39 @@
 
     
 
-/* ABOUT ME SECTION */
-.about-section {
-    width: 89%;
-    max-width: 1200px;
-    margin: 55px auto 70px;
+<!-- ABOUT ME SECTION -->
+<section class="about-section" id="about">
 
-    background-color: #ffffff;
+    <!-- PROFILE IMAGE -->
+    <div class="about-image">
+        <img src="images/aboutme.jpg"
+             alt="Najwa Maisarah">
+    </div>
 
-    padding: 45px 40px;
-    border-radius: 30px;
+    <!-- ABOUT CONTENT -->
+    <div class="about-content">
 
-    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.18);
+        <h2 class="about-greeting">hi, i'm</h2>
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 38px;
-}
+        <h1 class="about-name">NAJWA MAISARAH!</h1>
 
-/* PROFILE IMAGE */
-.about-image {
-    flex: 0 0 30%;
-}
+        <p class="about-description">
+            I am a final-year Computer Science student at
+            Universiti Sultan Zainal Abidin (UniSZA), majoring
+            in Software Development and a JPA scholar with an
+            interest in software development, visual design
+            and creative communication. Throughout my academic
+            journey, I have developed skills in programming,
+            problem-solving, teamwork and project development.
+            I also have experience in video editing, poster
+            design and creating visual content through my
+            involvement in student organisations and university
+            programmes.
+        </p>
 
-.about-image img {
-    width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover;
-}
+    </div>
 
-/* ABOUT CONTENT */
-.about-content {
-    flex: 1;
-}
-
-/* RESPONSIVE */
-@media (max-width: 768px) {
-    .about-section {
-        width: 90%;
-        padding: 30px 22px;
-        flex-direction: column;
-        gap: 25px;
-        text-align: center;
-    }
-
-    .about-image {
-        width: 75%;
-        flex: none;
-    }
-
-    .about-content {
-        width: 100%;
-    }
-}
-
+</section>
 
 
 <!-- EDUCATION SECTION -->
