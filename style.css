@@ -4,9 +4,10 @@
 
 @font-face {
     font-family: 'Adelia';
-    src: url('fonts/adelia%20alternate.otf') format('opentype');
+    src: url('./fonts/adelia%20alternate.otf') format('opentype');
     font-weight: normal;
     font-style: normal;
+    font-display: swap;
 }
 
 
@@ -260,6 +261,40 @@ body {
     flex: 1;
 }
 
+
+/* ABOUT GREETING */
+
+.about-greeting {
+    font-family: 'Adelia', cursive !important;
+    font-size: 60px;
+    font-weight: normal;
+    color: #000000;
+    line-height: 1.2;
+    margin-bottom: 5px;
+}
+
+/* ABOUT NAME */
+
+.about-name {
+    font-family: 'League Gothic', sans-serif !important;
+    font-size: clamp(65px, 8vw, 100px);
+    font-weight: 400;
+    color: #64112F;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+/* ABOUT DESCRIPTION */
+
+.about-description {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: justify;
+    color: #171217;
+}
+
+
 /* RESPONSIVE */
 @media (max-width: 768px) {
     .about-section {
@@ -455,25 +490,18 @@ footer {
     }
 
     .about-greeting {
-        font-family: 'Adelia', cursive !important;
-         font-size: 60px;
-         font-weight: normal;
-         color: #000000;
-         margin-bottom: 5px;
-    }
-
-    .about-name {
-        font-size: 65px;
-    }
-
-    .about-description {
-      font-family: 'League Gothic', sans-serif !important;
-    font-size: clamp(65px, 8vw, 100px);
-    font-weight: 400;
-    line-height: 1;
-    color: #64112F;
-    margin-bottom: 15px;
-    }
+          font-size: 50px;
+      }
+      
+      .about-name {
+          font-size: 65px;
+      }
+      
+      .about-description {
+          font-family: 'Poppins', sans-serif;
+          font-size: 13px;
+          line-height: 1.8;
+}
 
 }
 
