@@ -225,55 +225,59 @@ body {
 /* =========================================
    ABOUT ME SECTION
 ========================================= */
-
 .about-section {
-    min-height: auto;
-    padding: 80px 7.5% 50px;
-    display: grid;
-    grid-template-columns: 32% 1fr;
+    width: 89%;
+    max-width: 1200px;
+    margin: 55px auto 70px;
+
+    background-color: #ffffff;
+
+    padding: 45px 40px;
+    border-radius: 30px;
+
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.18);
+
+    display: flex;
     align-items: center;
-    gap: 4%;
-    scroll-margin-top: 0;
+    justify-content: center;
+    gap: 38px;
 }
 
+/* PROFILE IMAGE */
 .about-image {
-    width: 100%;
-    max-width: 430px;
+    flex: 0 0 30%;
 }
 
 .about-image img {
-    display: block;
     width: 100%;
-    height: 500px;
-    object-fit: contain;
-    object-position: center;
+    height: auto;
+    display: block;
+    object-fit: cover;
 }
 
+/* ABOUT CONTENT */
 .about-content {
-    width: 100%;
+    flex: 1;
 }
-.about-greeting {
-    font-family: 'Adelia', cursive;
-    font-size: 75px;
-    font-weight: normal;
-    color: #000000;
-    margin-bottom: 0;
-    line-height: 0.8;
-}
-.about-name {
-    font-family: 'League Gothic', sans-serif;
-    font-size: clamp(65px, 8vw, 125px);
-    font-weight: 400;
-    color: #64112F;
-    margin-top: 5px;
-    margin-bottom: 25px;
-}
-.about-description {
-    font-family: 'Poppins', sans-serif;
-    font-size: 17px;
-    line-height: 1.65;
-    text-align: justify;
-    color: #171217;
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .about-section {
+        width: 90%;
+        padding: 30px 22px;
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .about-image {
+        width: 75%;
+        flex: none;
+    }
+
+    .about-content {
+        width: 100%;
+    }
 }
 
 /* =========================================
