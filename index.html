@@ -407,8 +407,56 @@
         observer.observe(element);
     });
 
-</script>
+// CERTIFICATE FOLDER NAVIGATION
 
+function openCertificateFolder(folderName) {
+
+    const home = document.getElementById('certificateHome');
+
+    const pages = document.querySelectorAll('.certificate-page');
+
+    // Hide folder homepage
+    home.style.display = 'none';
+
+    // Hide all certificate pages
+    pages.forEach(page => {
+        page.style.display = 'none';
+    });
+
+    // Show selected folder page
+    const selectedPage = document.getElementById(folderName + 'Page');
+
+    if (selectedPage) {
+        selectedPage.style.display = 'block';
+        selectedPage.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+        });
+    }
+}
+
+
+// BACK TO FOLDER HOMEPAGE
+
+function backToCertificateHome() {
+
+    const home = document.getElementById('certificateHome');
+
+    const pages = document.querySelectorAll('.certificate-page');
+
+    pages.forEach(page => {
+        page.style.display = 'none';
+    });
+
+    home.style.display = 'block';
+
+    document.getElementById('certificates').scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+    });
+}
+
+    </script>
     
 </body>
 </html>
