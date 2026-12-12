@@ -208,128 +208,166 @@
 </section>
 
     
+
 <!-- CERTIFICATES SECTION -->
 <section class="certificates-section" id="certificates">
 
     <div class="certificates-container">
 
-        <!-- SECTION HEADING -->
-        <div class="certificate-heading reveal">
-            <p class="verified-text">Verified</p>
-            <h1>CERTIFICATES</h1>
-            <p class="certificate-subtitle">
-                A collection of my academic achievements,
-                recognitions and experiences.
-            </p>
-        </div>
+        <!-- FOLDER HOME -->
+        <div class="certificate-home" id="certificateHome">
 
-
-        <!-- ACADEMIC FOLDER -->
-        <div class="certificate-category academic-folder reveal">
-
-            <div class="folder-tab">
-                <h2>ACADEMICS</h2>
+            <div class="certificate-heading">
+                <p class="verified-text">✦ VERIFIED ✦</p>
+                <h1>CERTIFICATES</h1>
+                <p class="certificate-subtitle">
+                    A collection of my academic achievements,
+                    recognitions and experiences.
+                </p>
             </div>
 
-            <div class="folder-content">
+            <div class="certificate-folders">
 
-                <div class="certificate-grid">
+                <!-- ACADEMICS -->
+                <button class="certificate-folder"
+                    type="button"
+                    onclick="openCertificateFolder('academics')">
 
-                    <div class="certificate-card">
-                        <a href="images/certificates/academics/sem1.jpg" target="_blank">
-                            <img src="images/certificates/academics/sem1.jpg"
-                                 alt="Anugerah Dekan Semester 1">
-                        </a>
-                        <p>Anugerah Dekan Semester 1</p>
-                    </div>
+                    <span class="paper-peek"></span>
+                    <span class="folder-sparkle">✦</span>
+                    <img src="images/file2.png" alt="Academics folder">
+                    <span class="folder-label">academics</span>
+                </button>
 
-                    <div class="certificate-card">
-                        <a href="images/certificates/academics/sem2.jpg" target="_blank">
-                            <img src="images/certificates/academics/sem2.jpg"
-                                 alt="Anugerah Dekan Semester 2">
-                        </a>
-                        <p>Anugerah Dekan Semester 2</p>
-                    </div>
+                <!-- ORGANIZATIONS -->
+                <button class="certificate-folder"
+                    type="button"
+                    onclick="openCertificateFolder('organizations')">
 
-                    <div class="certificate-card">
-                        <a href="images/certificates/academics/sem3.jpg" target="_blank">
-                            <img src="images/certificates/academics/sem3.jpg"
-                                 alt="Anugerah Dekan Semester 3">
-                        </a>
-                        <p>Anugerah Dekan Semester 3</p>
-                    </div>
+                    <span class="paper-peek"></span>
+                    <span class="folder-sparkle">✦</span>
+                    <img src="images/file1.png" alt="Organizations folder">
+                    <span class="folder-label">organizations</span>
+                </button>
 
-                    <div class="certificate-card">
-                        <a href="images/certificates/academics/sem4.jpg" target="_blank">
-                            <img src="images/certificates/academics/sem4.jpg"
-                                 alt="Anugerah Dekan Semester 4">
-                        </a>
-                        <p>Anugerah Dekan Semester 4</p>
-                    </div>
+                <!-- OTHERS -->
+                <button class="certificate-folder"
+                    type="button"
+                    onclick="openCertificateFolder('others')">
 
-                </div>
+                    <span class="paper-peek"></span>
+                    <span class="folder-sparkle">✦</span>
+                    <img src="images/file3.png" alt="Others folder">
+                    <span class="folder-label">others</span>
+                </button>
+
             </div>
         </div>
 
 
-        <!-- ORGANIZATION FOLDER -->
-        <div class="certificate-category organization-folder reveal">
+        <!-- ACADEMICS PAGE -->
+        <div class="certificate-page" id="academicsPage">
 
-            <div class="folder-tab">
-                <h2>ORGANIZATIONS</h2>
-            </div>
+            <button class="back-button" onclick="backToCertificateHome()">
+                ← BACK
+            </button>
 
-            <div class="folder-content">
+            <h1>ACADEMICS</h1>
 
-                <div class="certificate-grid">
+            <div class="certificate-grid">
 
-                    <div class="certificate-card">
-                        <a href="images/certificates/organizations/certificate1.jpg" target="_blank">
-                            <img src="images/certificates/organizations/certificate1.jpg"
-                                 alt="Organization Certificate 1">
-                        </a>
-                        <p>Organization Certificate 1</p>
-                    </div>
-
-                    <div class="certificate-card">
-                        <a href="images/certificates/organizations/certificate2.jpg" target="_blank">
-                            <img src="images/certificates/organizations/certificate2.jpg"
-                                 alt="Organization Certificate 2">
-                        </a>
-                        <p>Organization Certificate 2</p>
-                    </div>
-
+                <div class="certificate-card">
+                    <a href="images/certificates/academics/sem1.jpg" target="_blank">
+                        <img src="images/certificates/academics/sem1.jpg"
+                             alt="Anugerah Dekan Semester 1">
+                    </a>
+                    <p>Anugerah Dekan Semester 1</p>
                 </div>
+
+                <div class="certificate-card">
+                    <a href="images/certificates/academics/sem2.jpg" target="_blank">
+                        <img src="images/certificates/academics/sem2.jpg"
+                             alt="Anugerah Dekan Semester 2">
+                    </a>
+                    <p>Anugerah Dekan Semester 2</p>
+                </div>
+
+                <div class="certificate-card">
+                    <a href="images/certificates/academics/sem3.jpg" target="_blank">
+                        <img src="images/certificates/academics/sem3.jpg"
+                             alt="Anugerah Dekan Semester 3">
+                    </a>
+                    <p>Anugerah Dekan Semester 3</p>
+                </div>
+
+                <div class="certificate-card">
+                    <a href="images/certificates/academics/sem4.jpg" target="_blank">
+                        <img src="images/certificates/academics/sem4.jpg"
+                             alt="Anugerah Dekan Semester 4">
+                    </a>
+                    <p>Anugerah Dekan Semester 4</p>
+                </div>
+
             </div>
         </div>
 
 
-        <!-- OTHERS FOLDER -->
-        <div class="certificate-category others-folder reveal">
+        <!-- ORGANIZATIONS PAGE -->
+        <div class="certificate-page" id="organizationsPage">
 
-            <div class="folder-tab">
-                <h2>OTHERS</h2>
-            </div>
+            <button class="back-button" onclick="backToCertificateHome()">
+                ← BACK
+            </button>
 
-            <div class="folder-content">
+            <h1>ORGANIZATIONS</h1>
 
-                <div class="certificate-grid">
+            <div class="certificate-grid">
 
-                    <!-- MUET -->
-                    <div class="certificate-card">
-                        <a href="images/certificates/others/muet.jpg" target="_blank">
-                            <img src="images/certificates/others/muet.jpg"
-                                 alt="MUET Certificate">
-                        </a>
-                        <p>MUET Band 4</p>
-                    </div>
-
+                <div class="certificate-card">
+                    <a href="images/certificates/organizations/certificate1.jpg" target="_blank">
+                        <img src="images/certificates/organizations/certificate1.jpg"
+                             alt="Organization Certificate 1">
+                    </a>
+                    <p>Organization Certificate 1</p>
                 </div>
+
+                <div class="certificate-card">
+                    <a href="images/certificates/organizations/certificate2.jpg" target="_blank">
+                        <img src="images/certificates/organizations/certificate2.jpg"
+                             alt="Organization Certificate 2">
+                    </a>
+                    <p>Organization Certificate 2</p>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- OTHERS PAGE -->
+        <div class="certificate-page" id="othersPage">
+
+            <button class="back-button" onclick="backToCertificateHome()">
+                ← BACK
+            </button>
+
+            <h1>OTHERS</h1>
+
+            <div class="certificate-grid">
+
+                <div class="certificate-card">
+                    <a href="images/certificates/others/muet.jpg" target="_blank">
+                        <img src="images/certificates/others/muet.jpg"
+                             alt="MUET Certificate">
+                    </a>
+                    <p>MUET Band 4</p>
+                </div>
+
             </div>
         </div>
 
     </div>
 </section>
+
 
 
     <!-- OTHER SECTIONS - TO BE DEVELOPED -->
