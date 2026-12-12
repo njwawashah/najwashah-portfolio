@@ -378,20 +378,22 @@ footer {
 
 
     /* ABOUT ME */
-      .about-section {
-          grid-template-columns: 1fr;
-          justify-items: center;
-          text-align: center;
-          padding: 100px 8% 60px;
-          gap: 35px;
-      }
-
-    .about-image {
-        max-width: 350px;
+    .about-section {
+        width: 90%;
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 8%;
+        gap: 30px;
     }
 
-    .browser-content img {
-        height: 380px;
+    .about-image {
+        width: 75%;
+        max-width: 350px;
+        flex: none;
+    }
+
+    .about-image img {
+        height: auto;
     }
 
     .about-content {
@@ -477,16 +479,18 @@ footer {
     /* ABOUT ME */
 
     .about-section {
-    padding: 100px 6% 50px;
-    gap: 25px;
-}
+        width: 90%;
+        padding: 30px 22px;
+        gap: 25px;
+    }
 
     .about-image {
+        width: 75%;
         max-width: 280px;
     }
 
-    .browser-content img {
-        height: 320px;
+    .about-image img {
+        height: auto;
     }
 
     .about-greeting {
@@ -623,141 +627,168 @@ footer {
 /* =========================================
    CERTIFICATES SECTION
 ========================================= */
+
 .certificates-section {
     min-height: 100vh;
-    padding: 80px 5% 50px;
-    scroll-margin-top: 0;
+    padding: 110px 5% 80px;
+    background-color: #D3BECA;
+    scroll-margin-top: 70px;
 }
 
-/* CERTIFICATE MAIN HEADING */
+.certificates-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 65px 45px 55px;
+    background-color: #FFFFFF;
+    border-radius: 35px;
+    box-shadow: 8px 12px 18px rgba(0, 0, 0, 0.18);
+}
 
+/* SECTION HEADING */
 .certificate-heading {
-    background: #986B78;
-    color: #FFF8F5;
-
-    padding: 75px 7%;
-    border-radius: 90px 90px 0 0;
-
-    position: relative;
-    overflow: hidden;
-
-    margin-bottom: 80px;
-}
-
-.certificate-heading::before {
-    content: '✦';
-    position: absolute;
-    top: 15px;
-    left: 8%;
-    font-size: 45px;
-    color: #F6C45C;
-}
-
-.certificate-heading::after {
-    content: '';
-    position: absolute;
-    right: 10%;
-    top: 0;
-
-    width: 25px;
-    height: 180px;
-
-    border: 6px solid #FFF8F5;
-    border-radius: 30px;
-    opacity: 0.9;
+    margin: 0 0 85px;
+    padding-left: 55px;
 }
 
 .verified-text {
     font-family: 'Adelia', cursive;
-    font-size: 65px;
+    font-size: 75px;
     font-weight: normal;
-    margin-bottom: 5px;
-    line-height: 1.2;
+    color: #64112F;
+    line-height: 1.1;
+    margin: 0 0 5px;
 }
 
 .certificate-heading h1 {
     font-family: 'League Gothic', sans-serif;
-    font-size: clamp(75px, 12vw, 150px);
+    font-size: clamp(75px, 10vw, 145px);
     font-weight: 400;
-    line-height: 1;
+    color: #64112F;
+    line-height: 0.9;
+    margin: 0;
 }
 
 .certificate-subtitle {
+    font-family: 'Poppins', sans-serif;
     font-size: 17px;
-    margin-top: 20px;
+    line-height: 1.7;
+    color: #292329;
+    margin-top: 30px;
 }
 
-
-/* CERTIFICATE CATEGORY */
-
+/* FOLDER BASE */
 .certificate-category {
+    position: relative;
     margin-bottom: 85px;
+    border-radius: 35px;
+    box-shadow: 5px 8px 12px rgba(0, 0, 0, 0.18);
 }
 
-.category-heading {
+.folder-tab {
+    position: relative;
+    z-index: 1;
     display: flex;
     align-items: center;
-    gap: 25px;
-    margin-bottom: 35px;
+    justify-content: center;
+    width: fit-content;
+    min-width: 280px;
+    min-height: 82px;
+    padding: 18px 35px;
+    margin-bottom: -1px;
+    border-radius: 30px 30px 0 0;
 }
 
-.category-heading h2 {
+.folder-tab h2 {
     font-family: 'Poppins', sans-serif;
-    font-size: 40px;
-    font-weight: 600;
-    white-space: nowrap;
+    font-size: 27px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.2;
+    margin: 0;
+    color: #FFFFFF;
 }
 
-.category-heading span {
-    height: 2px;
-    flex: 1;
-    background: #64112F;
-    opacity: 0.5;
+.folder-content {
+    position: relative;
+    padding: 65px 35px 55px;
+    border-radius: 0 35px 35px 35px;
 }
 
+/* FOLDER COLOURS */
+.academic-folder .folder-tab,
+.academic-folder .folder-content {
+    background-color: #64112F;
+}
+
+.organization-folder .folder-tab,
+.organization-folder .folder-content {
+    background-color: #C12F68;
+}
+
+.organization-folder .folder-tab {
+    margin-left: 145px;
+}
+
+.others-folder .folder-tab,
+.others-folder .folder-content {
+    background-color: #F5A9B8;
+}
+
+.others-folder .folder-tab {
+    margin-left: 290px;
+}
+
+.others-folder .folder-tab h2,
+.others-folder .certificate-card p {
+    color: #64112F;
+}
 
 /* CERTIFICATE GRID */
-
 .certificate-grid {
-    background: #F5CFD5;
-    padding: 45px;
-    border-radius: 25px;
-
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 35px 25px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 55px 35px;
 }
 
+/* CERTIFICATE CARD */
 .certificate-card {
-    text-align: center;
     min-width: 0;
+    text-align: center;
 }
 
 .certificate-card a {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 285px;
     overflow: hidden;
     border-radius: 15px;
-    background: #FFFFFF;
-    aspect-ratio: 3 / 4;
-    box-shadow: 0 5px 15px rgba(100, 17, 47, 0.12);
+    background-color: #FFFFFF;
 }
 
 .certificate-card img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: contain;
-    display: block;
+    object-position: center;
+    border-radius: 15px;
     transition: transform 0.4s ease;
 }
 
 .certificate-card a:hover img {
-    transform: scale(1.07);
+    transform: scale(1.04);
 }
 
 .certificate-card p {
-    margin-top: 12px;
+    font-family: 'Poppins', sans-serif;
     font-size: 14px;
     font-weight: 500;
+    line-height: 1.5;
+    color: #FFFFFF;
+    margin: 20px 0 0;
 }
 
 
@@ -849,39 +880,121 @@ footer {
         margin-bottom: 40px;
     }
 
-    .certificates-section {
-        padding: 100px 5% 60px;
+
+}
+
+
+
+/* =========================================
+   CERTIFICATES RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 900px) {
+    .certificates-container {
+        padding: 55px 30px 45px;
     }
 
     .certificate-heading {
-        padding: 65px 7%;
-        border-radius: 45px 45px 0 0;
+        padding-left: 20px;
+        margin-bottom: 65px;
+    }
+
+    .certificate-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 25px;
+    }
+
+    .folder-content {
+        padding: 45px 25px;
+    }
+
+    .certificate-card a {
+        height: 260px;
+    }
+
+    .organization-folder .folder-tab {
+        margin-left: 75px;
+    }
+
+    .others-folder .folder-tab {
+        margin-left: 150px;
+    }
+}
+
+@media (max-width: 600px) {
+    .certificates-section {
+        padding: 100px 4% 50px;
+    }
+
+    .certificates-container {
+        padding: 40px 15px 30px;
+        border-radius: 25px;
+    }
+
+    .certificate-heading {
+        padding: 0 5px;
+        margin-bottom: 45px;
     }
 
     .verified-text {
-        font-size: 40px;
+        font-size: 48px;
     }
 
     .certificate-heading h1 {
-        font-size: 65px;
+        font-size: clamp(58px, 14vw, 75px);
     }
 
     .certificate-subtitle {
         font-size: 13px;
+        line-height: 1.7;
+        margin-top: 18px;
     }
 
-    .category-heading h2 {
-        font-size: 29px;
+    .certificate-category {
+        margin-bottom: 55px;
+        border-radius: 22px;
+    }
+
+    .folder-tab {
+        min-width: 0;
+        min-height: 62px;
+        padding: 15px 20px;
+        border-radius: 20px 20px 0 0;
+    }
+
+    .folder-tab h2 {
+        font-size: 16px;
+    }
+
+    .folder-content {
+        padding: 30px 12px;
+        border-radius: 0 22px 22px 22px;
     }
 
     .certificate-grid {
-        padding: 20px;
-        gap: 25px 15px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 12px;
+    }
+
+    .certificate-card a {
+        height: 190px;
+        border-radius: 10px;
+    }
+
+    .certificate-card img {
+        border-radius: 10px;
     }
 
     .certificate-card p {
         font-size: 11px;
+        margin-top: 12px;
     }
 
-}
+    .organization-folder .folder-tab {
+        margin-left: 35px;
+    }
 
+    .others-folder .folder-tab {
+        margin-left: 70px;
+    }
+}
