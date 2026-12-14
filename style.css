@@ -486,9 +486,10 @@ body {
 ========================================= */
 
 .career-animation {
-    height: 75px;
+    height: 85px;
     max-width: 650px;
-    margin: 20px auto 10px;
+    margin: 25px auto 25px;
+
     position: relative;
 
     display: flex;
