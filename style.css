@@ -403,12 +403,14 @@ body {
 .career-browser {
     width: 100%;
     max-width: 1350px;
+    min-height: 720px;
     margin: auto;
+
     background: #FFFFFF;
     border-radius: 35px;
     overflow: hidden;
 
-   display: flex;
+    display: flex;
     flex-direction: column;
 
     box-shadow:
