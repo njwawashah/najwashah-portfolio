@@ -386,6 +386,418 @@ body {
 
 
 /* =========================================
+   CAREER EXPLORATION SECTION
+========================================= */
+
+.career-section {
+    min-height: 100vh;
+    padding: 75px 5.5% 65px;
+    scroll-margin-top: 0;
+    display: flex;
+    align-items: center;
+}
+
+/* MAIN BROWSER BOX */
+
+.career-browser {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    background: #FFFFFF;
+    border-radius: 35px;
+    overflow: hidden;
+
+    box-shadow:
+        0 12px 25px rgba(60, 20, 40, 0.20),
+        0 3px 8px rgba(60, 20, 40, 0.08);
+}
+
+/* BROWSER TOP BAR */
+
+.browser-bar {
+    height: 40px;
+    background: #DDDDDD;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0 25px;
+}
+
+.browser-dot {
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+}
+
+.browser-dot.red {
+    background: #F04424;
+}
+
+.browser-dot.yellow {
+    background: #FFD600;
+}
+
+.browser-dot.green {
+    background: #55B832;
+}
+
+/* INNER CONTENT */
+
+.career-content {
+    padding: 30px 4% 35px;
+}
+
+/* CAREER HEADING */
+
+.career-heading {
+    text-align: center;
+    position: relative;
+}
+
+.career-script {
+    display: block;
+    font-family: 'Adelia', cursive;
+    font-size: clamp(55px, 7vw, 85px);
+    color: #64112F;
+    line-height: 1.1;
+    transform: translateX(-100px);
+}
+
+.career-heading h1 {
+    font-family: 'League Gothic', sans-serif;
+    font-size: clamp(65px, 8vw, 105px);
+    font-weight: 400;
+    color: #64112F;
+    line-height: 0.95;
+    margin-top: -5px;
+}
+
+/* =========================================
+   CYBERSECURITY MOVING ELEMENT
+========================================= */
+
+.career-animation {
+    height: 75px;
+    max-width: 650px;
+    margin: 20px auto 10px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Moving signal line */
+
+.signal-line {
+    width: 85%;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #D3BECA,
+        #64112F,
+        #D3BECA,
+        transparent
+    );
+    position: absolute;
+}
+
+/* Glowing particles */
+
+.signal-particle {
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #64112F;
+    box-shadow: 0 0 12px #C68AA0;
+    animation: signalMove 4s ease-in-out infinite;
+}
+
+.particle-one {
+    animation-delay: 0s;
+}
+
+.particle-two {
+    animation-delay: 1s;
+}
+
+.particle-three {
+    animation-delay: 2s;
+}
+
+.particle-four {
+    animation-delay: 3s;
+}
+
+@keyframes signalMove {
+    0% {
+        transform: translateX(-220px) scale(0.6);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateX(220px) scale(1.2);
+        opacity: 0;
+    }
+}
+
+/* Floating shield icon */
+
+.signal-icon {
+    position: relative;
+    z-index: 2;
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #FFFFFF;
+    border: 2px solid #64112F;
+    color: #64112F;
+    font-size: 19px;
+
+    animation: shieldFloat 2.5s ease-in-out infinite;
+}
+
+@keyframes shieldFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* =========================================
+   CAREER CARDS
+========================================= */
+
+.career-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: start;
+}
+
+.career-card {
+    background: #B8CCDA;
+    border: 2px solid transparent;
+    border-radius: 30px;
+    padding: 23px 15px;
+    min-height: 163px;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.career-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(100, 17, 47, 0.15);
+}
+
+.career-card.featured {
+    border-color: #64112F;
+}
+
+/* CARD SUMMARY */
+
+.career-card summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.career-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.career-card h2 {
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.45;
+    min-height: 50px;
+}
+
+.career-card summary p {
+    color: #64112F;
+    font-size: 13px;
+    margin: 8px 0 12px;
+}
+
+/* EXPLORE BUTTON */
+
+.career-button {
+    display: inline-block;
+    background: #FFF4A9;
+    color: #171217;
+    border-radius: 30px;
+    padding: 8px 28px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.career-card:hover .career-button {
+    background: #64112F;
+    color: #FFFFFF;
+}
+
+/* EXPANDED CAREER DETAILS */
+
+.career-card[open] {
+    border-color: #64112F;
+    box-shadow: 0 10px 20px rgba(100, 17, 47, 0.12);
+}
+
+.career-card[open] .career-button {
+    background: #64112F;
+    color: #FFFFFF;
+}
+
+.career-card-details {
+    border-top: 1px solid rgba(100, 17, 47, 0.25);
+    margin-top: 18px;
+    padding-top: 15px;
+}
+
+.career-card-details p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.career-tag {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: #FFFFFF;
+    color: #64112F;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* FOOTER TEXT */
+
+.career-footer-text {
+    text-align: center;
+    color: #986B78;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 28px;
+}
+
+/* =========================================
+   CAREER RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .career-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .career-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .career-section {
+        padding: 100px 5% 50px;
+    }
+
+    .career-browser {
+        border-radius: 25px;
+    }
+
+    .career-content {
+        padding: 30px 6%;
+    }
+
+    .career-script {
+        font-size: 55px;
+        transform: translateX(-40px);
+    }
+
+    .career-heading h1 {
+        font-size: 65px;
+    }
+
+    .career-animation {
+        height: 60px;
+    }
+
+    @keyframes signalMove {
+        0% {
+            transform: translateX(-100px);
+            opacity: 0;
+        }
+
+        20%, 80% {
+            opacity: 1;
+        }
+
+        100% {
+            transform: translateX(100px);
+            opacity: 0;
+        }
+    }
+
+    .career-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .career-card:last-child {
+        grid-column: auto;
+    }
+
+    .career-card {
+        min-height: auto;
+        padding: 22px;
+    }
+
+    .career-card h2 {
+        min-height: auto;
+    }
+
+}
+
+/* Accessibility: reduce motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .signal-particle,
+    .signal-icon {
+        animation: none;
+    }
+
+    .career-card {
+        transition: none;
+    }
+
+}
+
+/* =========================================
    CERTIFICATES SECTION
 ========================================= */
 
