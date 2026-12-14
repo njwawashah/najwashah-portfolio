@@ -1525,3 +1525,35 @@ footer {
     }
 
 }
+
+
+/* =========================================
+   FIX CAREER CARDS
+========================================= */
+
+/* Remove blue/purple hyperlink colour and underline */
+.career-grid a.career-card,
+.career-grid a.career-card:visited,
+.career-grid a.career-card:hover,
+.career-grid a.career-card:active {
+    color: #171217;
+    text-decoration: none;
+}
+
+/* Remove maroon border from middle card */
+.career-grid .career-card.featured {
+    border: none;
+}
+
+/* Make all cards consistent */
+.career-grid .career-card {
+    background: #B8CCDA;
+    border: none;
+    cursor: pointer;
+}
+
+/* Hover animation */
+.career-grid .career-card:hover {
+    transform: translateY(-5px);
+}
+
