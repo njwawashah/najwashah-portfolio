@@ -1,0 +1,504 @@
+
+/* =========================================
+   CAREER DETAILS - GENERAL
+========================================= */
+
+.career-detail-body {
+    background: #D3BECA;
+    font-family: 'Poppins', sans-serif;
+    color: #21171D;
+    overflow-x: hidden;
+}
+
+/* NAVIGATION */
+
+.career-detail-body header {
+    position: relative;
+    width: 100%;
+    z-index: 10;
+}
+
+.career-detail-body .navbar {
+    padding: 15px 5%;
+}
+
+.detail-back-link {
+    color: #64112F;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.detail-back-link:hover {
+    transform: translateX(-4px);
+}
+
+/* MAIN CONTAINER */
+
+.detail-main {
+    width: 100%;
+    padding: 30px 5% 60px;
+}
+
+.detail-browser {
+    width: 100%;
+    max-width: 1350px;
+    margin: auto;
+    background: #FFFFFF;
+    border-radius: 35px;
+    overflow: hidden;
+    box-shadow: 0 12px 25px rgba(60, 20, 40, 0.18);
+}
+
+/* BROWSER TOP BAR */
+
+.detail-browser .browser-bar {
+    height: 55px;
+    background: #DDDDDD;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 25px;
+}
+
+/* =========================================
+   PROFILE PAGE 1 & 2
+========================================= */
+
+.profile-page {
+    min-height: 100vh;
+    padding: 45px 4.5% 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+    background: #FFFFFF;
+}
+
+/* INTRODUCTION */
+
+.profile-intro {
+    background: #B8CCDA;
+    border-radius: 25px;
+    padding: 20px 25px;
+}
+
+.profile-category {
+    display: inline-block;
+    color: #64112F;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.profile-intro h1 {
+    font-size: clamp(22px, 2.3vw, 30px);
+    margin-bottom: 10px;
+    color: #171217;
+}
+
+.profile-alias {
+    display: inline-block;
+    background: #FFF4A9;
+    border-radius: 30px;
+    padding: 7px 13px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.profile-description {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* MAIN GRID */
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.85fr;
+    gap: 30px;
+    align-items: center;
+}
+
+/* RESPONSIBILITIES */
+
+.responsibility-card {
+    background: #FFFFFF;
+    border: 9px solid #C8C58B;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 9px 15px rgba(0, 0, 0, 0.13);
+}
+
+.profile-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #FCE2EC;
+    color: #C13E72;
+    width: fit-content;
+    padding: 10px 15px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+
+.profile-card-heading h2 {
+    font-size: 19px;
+}
+
+.responsibility-card ul {
+    padding-left: 23px;
+}
+
+.responsibility-card li {
+    font-size: 14px;
+    line-height: 1.65;
+    margin-bottom: 5px;
+}
+
+/* TECHNICAL SKILLS */
+
+.technical-card {
+    position: relative;
+    background: #F1EFEF;
+    padding: 35px 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.14);
+}
+
+.technical-heading {
+    text-align: center;
+    margin-bottom: 30px;
+    transform: rotate(-3deg);
+}
+
+.technical-heading span {
+    display: block;
+    font-size: clamp(25px, 3vw, 38px);
+    font-weight: 700;
+}
+
+.technical-heading strong {
+    display: block;
+    background: #171217;
+    color: #FFFFFF;
+    padding: 5px;
+    font-size: 25px;
+    letter-spacing: 5px;
+}
+
+.technical-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.technical-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed #C7B8BE;
+}
+
+.technical-item i {
+    color: #B34D77;
+    width: 20px;
+    text-align: center;
+}
+
+.technical-decoration {
+    position: absolute;
+    bottom: -25px;
+    left: -20px;
+    font-size: 55px;
+    color: #D45A91;
+    transform: rotate(-15deg);
+}
+
+/* =========================================
+   PROFILE PAGE 2
+========================================= */
+
+.profile-page-two {
+    border-top: 2px dashed #E5D6DD;
+    display: grid;
+    grid-template-columns: 0.85fr 1.3fr;
+    align-content: center;
+    align-items: center;
+    gap: 35px;
+    padding-top: 55px;
+    padding-bottom: 30px;
+}
+
+/* PROFESSIONAL SKILLS */
+
+.professional-card {
+    width: 100%;
+}
+
+.professional-heading {
+    text-align: center;
+    margin-bottom: 30px;
+    transform: rotate(-3deg);
+}
+
+.professional-heading span {
+    display: block;
+    font-size: clamp(25px, 3vw, 38px);
+    font-weight: 700;
+}
+
+.professional-heading strong {
+    display: block;
+    background: #171217;
+    color: #FFFFFF;
+    font-size: 25px;
+    letter-spacing: 5px;
+    padding: 5px;
+}
+
+.professional-list {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.professional-list div {
+    background: #FCE8EF;
+    padding: 14px 12px;
+    border-radius: 30px;
+    text-align: center;
+    font-size: 13px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* RIGHT COLUMN */
+
+.profile-right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* QUALIFICATIONS */
+
+.qualification-card {
+    background: #A8798B;
+    color: #FFFFFF;
+    padding: 22px;
+    border-radius: 25px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.12);
+}
+
+.qualification-card h2,
+.industry-card h2 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.qualification-card ul,
+.industry-card ul {
+    padding-left: 20px;
+}
+
+.qualification-card li {
+    background: #FCECF1;
+    color: #21171D;
+    padding: 9px 12px;
+    margin-bottom: 7px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+/* INDUSTRIES */
+
+.industry-card {
+    background: #D18CA9;
+    color: #21171D;
+    padding: 22px;
+    border-radius: 25px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.12);
+}
+
+.industry-card li {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 3px;
+}
+
+/* CAREER PROGRESSION */
+
+.progression-card {
+    grid-column: 1 / -1;
+    background: #F4EDF0;
+    padding: 22px;
+    border-radius: 20px;
+}
+
+.progression-card h2 {
+    text-align: center;
+    color: #64112F;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.progression-timeline {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.progression-item {
+    flex: 1;
+    text-align: center;
+    position: relative;
+}
+
+.progression-item span {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #64112F;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.progression-item p {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+/* FOOTER */
+
+.profile-page-footer {
+    display: flex;
+    justify-content: space-between;
+    color: #987687;
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding-top: 10px;
+    border-top: 1px solid #E9DDE2;
+}
+
+/* BOTTOM NAVIGATION */
+
+.detail-navigation {
+    max-width: 1350px;
+    margin: 25px auto 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.detail-navigation a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #64112F;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.detail-navigation a:hover {
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   TABLET & MOBILE
+========================================= */
+
+@media (max-width: 850px) {
+
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-page-two {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-page {
+        min-height: auto;
+    }
+
+    .progression-timeline {
+        flex-wrap: wrap;
+    }
+
+    .progression-item {
+        flex: 1 1 30%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .detail-main {
+        padding: 20px 4% 40px;
+    }
+
+    .detail-browser {
+        border-radius: 22px;
+    }
+
+    .profile-page {
+        padding: 25px 5%;
+        gap: 25px;
+    }
+
+    .profile-intro {
+        padding: 18px;
+    }
+
+    .profile-intro h1 {
+        font-size: 22px;
+    }
+
+    .profile-alias {
+        font-size: 11px;
+    }
+
+    .profile-description {
+        font-size: 12px;
+    }
+
+    .responsibility-card {
+        padding: 17px;
+        border-width: 6px;
+    }
+
+    .responsibility-card li {
+        font-size: 12px;
+    }
+
+    .technical-item {
+        font-size: 11px;
+    }
+
+    .profile-card-heading h2 {
+        font-size: 16px;
+    }
+
+    .qualification-card h2,
+    .industry-card h2 {
+        font-size: 17px;
+    }
+
+    .detail-navigation {
+        flex-wrap: wrap;
+    }
+
+}
