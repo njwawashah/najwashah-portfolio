@@ -402,7 +402,8 @@ body {
 
 .career-browser {
     width: 100%;
-    max-width: 1250px;
+    max-width: 1350px;
+   min-height: 720px;
     margin: auto;
     background: #FFFFFF;
     border-radius: 35px;
