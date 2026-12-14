@@ -385,33 +385,28 @@ body {
 }
 
 
+
 /* =========================================
    CAREER EXPLORATION SECTION
 ========================================= */
 
 .career-section {
     min-height: 100vh;
-    padding: 80px 5% 60px;
+    padding: 75px 5.5% 65px;
     scroll-margin-top: 0;
     display: flex;
     align-items: center;
-   justify-content: center;
 }
 
 /* MAIN BROWSER BOX */
 
 .career-browser {
     width: 100%;
-    max-width: 1350px;
-    min-height: 720px;
+    max-width: 1250px;
     margin: auto;
-
     background: #FFFFFF;
     border-radius: 35px;
     overflow: hidden;
-
-    display: flex;
-    flex-direction: column;
 
     box-shadow:
         0 12px 25px rgba(60, 20, 40, 0.20),
@@ -450,12 +445,7 @@ body {
 /* INNER CONTENT */
 
 .career-content {
-    flex: 1;
-    padding: 45px 4% 40px;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    padding: 30px 4% 35px;
 }
 
 /* CAREER HEADING */
@@ -488,10 +478,9 @@ body {
 ========================================= */
 
 .career-animation {
-    height: 85px;
+    height: 75px;
     max-width: 650px;
-    margin: 25px auto 25px;
-
+    margin: 20px auto 10px;
     position: relative;
 
     display: flex;
