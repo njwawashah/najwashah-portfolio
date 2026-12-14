@@ -392,10 +392,11 @@ body {
 
 .career-section {
     min-height: 100vh;
-    padding: 75px 5.5% 65px;
+    padding: 95px 5.5% 65px;
     scroll-margin-top: 0;
     display: flex;
     align-items: center;
+    justify-content: center;
 }
 
 /* MAIN BROWSER BOX */
@@ -403,11 +404,13 @@ body {
 .career-browser {
     width: 100%;
     max-width: 1350px;
-   min-height: 720px;
-    margin: auto;
+    min-height: 680px;
+    margin: 0 auto;
     background: #FFFFFF;
     border-radius: 35px;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
 
     box-shadow:
         0 12px 25px rgba(60, 20, 40, 0.20),
@@ -423,6 +426,7 @@ body {
     align-items: center;
     gap: 7px;
     padding: 0 25px;
+    flex-shrink: 0;
 }
 
 .browser-dot {
@@ -443,10 +447,15 @@ body {
     background: #55B832;
 }
 
-/* INNER CONTENT */
+/* INNER CONTENT - CENTERED VERTICALLY & HORIZONTALLY */
 
 .career-content {
-    padding: 30px 4% 35px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 5% 45px;
 }
 
 /* CAREER HEADING */
@@ -462,7 +471,7 @@ body {
     font-size: clamp(55px, 7vw, 85px);
     color: #64112F;
     line-height: 1.1;
-    transform: translateX(-100px);
+    transform: translateX(-75px);
 }
 
 .career-heading h1 {
@@ -479,17 +488,15 @@ body {
 ========================================= */
 
 .career-animation {
+    width: 100%;
     height: 75px;
     max-width: 650px;
-    margin: 20px auto 10px;
+    margin: 18px auto 22px;
     position: relative;
-
     display: flex;
     align-items: center;
     justify-content: center;
 }
-
-/* Moving signal line */
 
 .signal-line {
     width: 85%;
@@ -505,8 +512,6 @@ body {
     position: absolute;
 }
 
-/* Glowing particles */
-
 .signal-particle {
     position: absolute;
     width: 9px;
@@ -517,71 +522,44 @@ body {
     animation: signalMove 4s ease-in-out infinite;
 }
 
-.particle-one {
-    animation-delay: 0s;
-}
-
-.particle-two {
-    animation-delay: 1s;
-}
-
-.particle-three {
-    animation-delay: 2s;
-}
-
-.particle-four {
-    animation-delay: 3s;
-}
+.particle-one { animation-delay: 0s; }
+.particle-two { animation-delay: 1s; }
+.particle-three { animation-delay: 2s; }
+.particle-four { animation-delay: 3s; }
 
 @keyframes signalMove {
     0% {
         transform: translateX(-220px) scale(0.6);
         opacity: 0;
     }
-
-    20% {
+    20%, 80% {
         opacity: 1;
     }
-
-    80% {
-        opacity: 1;
-    }
-
     100% {
         transform: translateX(220px) scale(1.2);
         opacity: 0;
     }
 }
 
-/* Floating shield icon */
-
 .signal-icon {
     position: relative;
     z-index: 2;
     width: 43px;
     height: 43px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     border-radius: 50%;
     background: #FFFFFF;
     border: 2px solid #64112F;
     color: #64112F;
     font-size: 19px;
-
     animation: shieldFloat 2.5s ease-in-out infinite;
 }
 
 @keyframes shieldFloat {
-    0%, 100% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-8px);
-    }
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
 }
 
 /* =========================================
@@ -589,18 +567,34 @@ body {
 ========================================= */
 
 .career-grid {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-    align-items: start;
+    gap: 28px;
+    align-items: stretch;
 }
 
-.career-card {
+.career-grid a.career-card,
+.career-grid a.career-card:visited,
+.career-grid a.career-card:hover,
+.career-grid a.career-card:active {
     background: #B8CCDA;
     border: 2px solid transparent;
-    border-radius: 30px;
-    padding: 23px 15px;
-    min-height: 163px;
+    border-radius: 28px;
+    padding: 28px 22px;
+    min-height: 175px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    color: #171217;
+    text-decoration: none;
+    cursor: pointer;
 
     transition:
         transform 0.35s ease,
@@ -608,37 +602,25 @@ body {
         border-color 0.35s ease;
 }
 
-.career-card:hover {
-    transform: translateY(-8px);
+.career-grid a.career-card:hover {
+    transform: translateY(-6px);
     box-shadow: 0 12px 20px rgba(100, 17, 47, 0.15);
-}
-
-.career-card.featured {
     border-color: #64112F;
 }
 
-/* CARD SUMMARY */
-
-.career-card summary {
-    list-style: none;
-    cursor: pointer;
-}
-
-.career-card summary::-webkit-details-marker {
-    display: none;
-}
-
 .career-card h2 {
-    font-size: 17px;
+    font-size: 18px;
     font-weight: 700;
-    line-height: 1.45;
-    min-height: 50px;
+    color: #171217;
+    line-height: 1.4;
+    margin-bottom: 6px;
 }
 
-.career-card summary p {
+.career-card p {
     color: #64112F;
     font-size: 13px;
-    margin: 8px 0 12px;
+    font-weight: 500;
+    margin-bottom: 16px;
 }
 
 /* EXPLORE BUTTON */
@@ -649,50 +631,14 @@ body {
     color: #171217;
     border-radius: 30px;
     padding: 8px 28px;
-
     font-size: 12px;
     font-weight: 700;
-
     transition: 0.3s;
 }
 
 .career-card:hover .career-button {
     background: #64112F;
     color: #FFFFFF;
-}
-
-/* EXPANDED CAREER DETAILS */
-
-.career-card[open] {
-    border-color: #64112F;
-    box-shadow: 0 10px 20px rgba(100, 17, 47, 0.12);
-}
-
-.career-card[open] .career-button {
-    background: #64112F;
-    color: #FFFFFF;
-}
-
-.career-card-details {
-    border-top: 1px solid rgba(100, 17, 47, 0.25);
-    margin-top: 18px;
-    padding-top: 15px;
-}
-
-.career-card-details p {
-    font-size: 13px;
-    line-height: 1.7;
-}
-
-.career-tag {
-    display: inline-block;
-    margin-top: 12px;
-    padding: 5px 12px;
-    border-radius: 20px;
-    background: #FFFFFF;
-    color: #64112F;
-    font-size: 11px;
-    font-weight: 600;
 }
 
 /* FOOTER TEXT */
@@ -702,7 +648,7 @@ body {
     color: #986B78;
     font-size: 12px;
     letter-spacing: 1px;
-    margin-top: 28px;
+    margin-top: 32px;
 }
 
 /* =========================================
@@ -1525,35 +1471,3 @@ footer {
     }
 
 }
-
-
-/* =========================================
-   FIX CAREER CARDS
-========================================= */
-
-/* Remove blue/purple hyperlink colour and underline */
-.career-grid a.career-card,
-.career-grid a.career-card:visited,
-.career-grid a.career-card:hover,
-.career-grid a.career-card:active {
-    color: #171217;
-    text-decoration: none;
-}
-
-/* Remove maroon border from middle card */
-.career-grid .career-card.featured {
-    border: none;
-}
-
-/* Make all cards consistent */
-.career-grid .career-card {
-    background: #B8CCDA;
-    border: none;
-    cursor: pointer;
-}
-
-/* Hover animation */
-.career-grid .career-card:hover {
-    transform: translateY(-5px);
-}
-
