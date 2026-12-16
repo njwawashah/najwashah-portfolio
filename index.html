@@ -252,7 +252,7 @@
                 
                         <h2>Cyber Incident Responder</h2>
                         <p>First Responder • Blue Team</p>
-                        <span class="career-button">Explore →</span>
+                        <span class="career-button">Explore</span>
                 
                     </a>
                 
@@ -262,7 +262,7 @@
                 
                         <h2>Secure Software Developer</h2>
                         <p>Programming • Application Security</p>
-                        <span class="career-button">Explore →</span>
+                        <span class="career-button">Explore</span>
                 
                     </a>
                 
@@ -272,7 +272,7 @@
                 
                         <h2>Digital Forensics Investigator</h2>
                         <p>Digital Detective • Evidence Recovery</p>
-                        <span class="career-button">Explore →</span>
+                        <span class="career-button">Explore</span>
                 
                     </a>
                 
@@ -1280,6 +1280,55 @@
             updateActiveNav();
         })();
     </script>
+
+    <script>
+    const pillarData = {
+        coding: {
+            title: 'Secure Coding Practices',
+            desc: 'Writing clean, defensive code that reduces security weaknesses such as injection flaws, unsafe inputs, and logic errors.'
+        },
+        auth: {
+            title: 'Authentication & Access Control',
+            desc: 'Verifying user identities securely and enforcing least-privilege permissions so users can only access authorized resources.'
+        },
+        api: {
+            title: 'API Security',
+            desc: 'Protecting endpoints with proper token validation, rate limiting, input checks, and secure data exchange between clients and servers.'
+        },
+        data: {
+            title: 'Data Protection',
+            desc: 'Safeguarding sensitive user and system data at rest and in transit through encryption, proper storage, and careful handling.'
+        },
+        vuln: {
+            title: 'Application Vulnerability Management',
+            desc: 'Identifying, testing, and patching common application vulnerabilities early in the development lifecycle.'
+        },
+        comm: {
+            title: 'Secure Communication',
+            desc: 'Ensuring data transmitted across networks, cloud services, and external integrations uses protected channels like HTTPS/TLS.'
+        }
+    };
+
+    function showPillar(key, btnEl) {
+        const displayEl = document.getElementById('pillar-display');
+        const info = pillarData[key];
+        if (!displayEl || !info) return;
+
+        const buttons = document.querySelectorAll('.pillar-tabs .pillar-btn');
+        buttons.forEach((btn) => btn.classList.remove('active'));
+
+        if (btnEl) {
+            btnEl.classList.add('active');
+        }
+
+        displayEl.innerHTML = `
+            <div class="pillar-content">
+                <h4>${info.title}</h4>
+                <p>${info.desc}</p>
+            </div>
+        `;
+    }
+</script>
 
 </body>
 </html>
