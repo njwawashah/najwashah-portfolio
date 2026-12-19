@@ -2985,4 +2985,192 @@ body {
     }
 }
 
+/* =========================================
+   REFERENCES
+========================================= */
 
+.references-section {
+    --ref-maroon: #580b21;
+    --ref-maroon-soft: #7b223a;
+    --ref-text: #2c171d;
+    --ref-blue: #dcebf5;
+    --ref-yellow: #fdf5cc;
+    --ref-pink: #f6e1ea;
+    background-color: #cfb8c6;
+    color: var(--ref-text);
+    padding: 72px 24px 96px;
+    position: relative;
+    overflow: hidden;
+}
+
+.ref-container {
+    max-width: 1120px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.ref-header {
+    text-align: center;
+    position: relative;
+    margin-bottom: 36px;
+}
+
+.ref-script {
+    font-family: "Dancing Script", cursive;
+    font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+    color: var(--ref-maroon);
+    line-height: 0.9;
+    margin-bottom: -6px;
+}
+
+.ref-heading {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(3.2rem, 6.5vw, 4.8rem);
+    color: var(--ref-maroon);
+    letter-spacing: 2px;
+    line-height: 1;
+}
+
+.ref-subtitle {
+    max-width: 580px;
+    margin: 12px auto 0;
+    font-size: 0.95rem;
+    color: var(--ref-maroon-soft);
+}
+
+.ref-sparkle {
+    position: absolute;
+    pointer-events: none;
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.9));
+}
+
+.ref-sparkle-1 { top: 8px; right: 12%; width: 36px; }
+.ref-sparkle-2 { bottom: -8px; left: 10%; width: 22px; }
+
+.ref-filter-bar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 42px;
+}
+
+.ref-filter-pill {
+    border: 1.5px solid var(--ref-maroon);
+    background-color: rgba(255, 255, 255, 0.55);
+    color: var(--ref-maroon);
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 8px 20px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ref-filter-pill.active,
+.ref-filter-pill:hover {
+    background-color: var(--ref-maroon);
+    color: #ffffff;
+}
+
+.ref-grid-wrapper { position: relative; }
+
+.ref-loopy-line {
+    position: absolute;
+    top: 38%;
+    left: -6%;
+    width: 112%;
+    height: auto;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.65;
+}
+
+.ref-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 24px;
+    position: relative;
+    z-index: 2;
+}
+
+.ref-card {
+    background-color: #ffffff;
+    border-radius: 22px;
+    padding: 24px;
+    box-shadow: 0 12px 30px rgba(88, 11, 33, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ref-card:hover { transform: translateY(-5px) rotate(-0.5deg); }
+.ref-card.hidden { display: none; }
+
+.ref-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.ref-badge {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    color: var(--ref-maroon);
+}
+
+.ref-badge-article { background-color: var(--ref-blue); }
+.ref-badge-docs { background-color: var(--ref-yellow); }
+.ref-badge-tools { background-color: var(--ref-pink); }
+.ref-year { font-size: 0.8rem; font-weight: 600; color: var(--ref-maroon-soft); }
+
+.ref-title {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.5rem;
+    color: var(--ref-maroon);
+    line-height: 1.15;
+    margin-bottom: 6px;
+}
+
+.ref-author { font-size: 0.83rem; font-weight: 500; margin-bottom: 10px; }
+
+.ref-citation {
+    font-size: 0.78rem;
+    color: #5c434a;
+    line-height: 1.55;
+    background-color: #faf5f7;
+    padding: 10px 12px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.ref-actions { display: flex; gap: 10px; align-items: center; margin-top: auto; }
+
+.ref-btn-visit {
+    background-color: var(--ref-maroon);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 999px;
+}
+
+.ref-btn-copy {
+    background-color: transparent;
+    border: 1.5px solid #dec6cf;
+    color: var(--ref-maroon);
+    font-size: 0.78rem;
+    font-weight: 500;
+    padding: 7px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.ref-btn-copy.copied { background-color: var(--ref-yellow); border-color: var(--ref-maroon); }
