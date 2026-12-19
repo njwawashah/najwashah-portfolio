@@ -1433,5 +1433,38 @@
     }
 </script>
 
+    <script>
+    const refPills = document.querySelectorAll("#references .ref-filter-pill");
+    const refCards = document.querySelectorAll("#references .ref-card");
+
+    refPills.forEach((pill) => {
+        pill.addEventListener("click", () => {
+            refPills.forEach((p) => p.classList.remove("active"));
+            pill.classList.add("active");
+
+            const filter = pill.dataset.filter;
+            refCards.forEach((card) => {
+                const match = filter === "all" || card.dataset.category === filter;
+                card.classList.toggle("hidden", !match);
+            });
+        });
+    });
+
+    document.querySelectorAll("#references .ref-btn-copy").forEach((btn) => {
+        btn.addEventListener("click", () => {
+            const citationText = btn.closest(".ref-card").querySelector(".ref-citation").textContent.trim();
+            navigator.clipboard.writeText(citationText).then(() => {
+                const original = btn.textContent;
+                btn.textContent = "Copied!";
+                btn.classList.add("copied");
+                setTimeout(() => {
+                    btn.textContent = original;
+                    btn.classList.remove("copied");
+                }, 1600);
+            });
+        });
+    });
+</script>
+
 </body>
 </html>
