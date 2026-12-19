@@ -3121,7 +3121,7 @@ body {
 .ref-year { font-size: 0.8rem; font-weight: 600; color: var(--ref-maroon-soft); }
 
 .ref-title {
-    font-family: "League Gothic", sans-serif;
+    font-family: "Poppins", sans-serif;
    font-weight: 400;
     font-size: 1.5rem;
     color: var(--ref-maroon);
