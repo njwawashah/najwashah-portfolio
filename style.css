@@ -3025,6 +3025,8 @@ body {
 
 .ref-heading {
     font-family: "League Gothic", sans-serif;
+    font-weight: 400;
+    font-synthesis-weight: none;
     font-size: clamp(3.2rem, 6.5vw, 4.8rem);
     color: var(--ref-maroon);
     letter-spacing: 2px;
@@ -3130,7 +3132,8 @@ body {
 .ref-year { font-size: 0.8rem; font-weight: 600; color: var(--ref-maroon-soft); }
 
 .ref-title {
-    font-family: "Bebas Neue", sans-serif;
+    font-family: "League Gothic", sans-serif;
+   font-weight: 400;
     font-size: 1.5rem;
     color: var(--ref-maroon);
     line-height: 1.15;
