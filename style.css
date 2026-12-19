@@ -3024,7 +3024,7 @@ body {
 }
 
 .ref-heading {
-    font-family: "Bebas Neue", sans-serif;
+    font-family: "League Gothic", sans-serif;
     font-size: clamp(3.2rem, 6.5vw, 4.8rem);
     color: var(--ref-maroon);
     letter-spacing: 2px;
